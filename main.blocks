@@ -1,0 +1,13 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="IjX`:8R06,re9bG4}^XL" x="0" y="0"><statement name="HANDLER"><block type="rekabit_set_servo_position" id="lXj277{^tzcwWW0e%Z;o"><field name="servo">ServoChannel.S1</field><value name="position"><shadow type="math_number_minmax" id="Y4fWz=4e{P_zF$nkX:?u"><mutation min="0" max="180" label="Number" precision="0"></mutation><field name="SLIDER">90</field></shadow></value><next><block type="basic_show_icon" id="!@kv(fCXZq}yI)7~k4$("><field name="i">IconNames.Happy</field></block></next></block></statement></block><block type="device_button_event" id="+rv1IOR4F1%r}~mwi`/+" x="440" y="0"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="rekabit_set_servo_position" id="yHqG0Q-,AX5B9Wr_yYlJ"><field name="servo">ServoChannel.S1</field><value name="position"><shadow type="math_number_minmax" id="rD3b}z`h11Cf_|?I|U4p"><mutation min="0" max="180" label="Number" precision="0"></mutation><field name="SLIDER">90</field></shadow></value><next><block type="basic_show_icon" id="Y]B);!t(OZ9CBBUcv,W["><field name="i">IconNames.Happy</field></block></next></block></statement></block><block type="device_button_event" id="!-,bC%^lr[.b`iKq2JBg" x="880" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="rekabit_set_servo_position" id="gv^7yZNr[MR8IichGnHx"><field name="servo">ServoChannel.S1</field><value name="position"><shadow type="math_number_minmax" id="^2C`!?AP{bR,t^KLw0y8"><mutation min="0" max="180" label="Number" precision="0"></mutation><field name="SLIDER">45</field></shadow></value><next><block type="device_show_leds" id=",1S~{Y;Wjtj8y`XFSrps"><field name="LEDS">`
+        . . . . . 
+        # . # . . 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></next></block></statement></block><block type="device_button_event" id="H37DC?1WKZ!E23;$G-sg" x="8" y="265"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="rekabit_set_servo_position" id="Fjx^CaA/D-Ktlwi(,]0h"><field name="servo">ServoChannel.S1</field><value name="position"><shadow type="math_number_minmax" id="O5jM_$wpjHADu2-bz8G)"><mutation min="0" max="180" label="Number" precision="0"></mutation><field name="SLIDER">135</field></shadow></value><next><block type="device_show_leds" id="rx:z;@SGgu1:U:$+Tc3["><field name="LEDS">`
+        . . . . . 
+        . . # . # 
+        . . . . . 
+        # . . . # 
+        . # # # .
+        `</field></block></next></block></statement></block></xml>
